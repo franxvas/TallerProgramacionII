@@ -1,0 +1,13 @@
+#ox_ferreteria_CuadroMando__core .ox-view {
+    max-width: 1280px;
+    margin: 24px auto 0 auto;
+}
+
+#ox_ferreteria_CuadroMando__core .ox-large-display {
+    min-width: 260px;
+}
+
+#ox_ferreteria_CuadroMando__editor_productosSinStock .ox-large-display,
+#ox_ferreteria_CuadroMando__editor_productosBajoStock .ox-large-display {
+    border-left: 4px solid #c2410c;
+}

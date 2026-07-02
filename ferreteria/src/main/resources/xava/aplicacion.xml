@@ -1,0 +1,66 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+
+<!DOCTYPE aplicacion SYSTEM "dtds/aplicacion.dtd">
+
+<aplicacion nombre="ferreteria" etiqueta="Ferreteria"> 
+	
+	<!--
+	Un módulo por defecto se asume para cada
+	controlador en <modulo-defecto/> 
+	-->
+	<modulo-defecto>		  
+		<controlador nombre="Typical"/>		
+	</modulo-defecto>
+	
+	<modulo nombre="CuadroMando" carpeta="Gerencia" etiqueta="Dashboard">
+		<modelo nombre="CuadroMando"/>
+		<controlador nombre="InitModelWithNewInstance"/>
+	</modulo>
+
+	<modulo nombre="Producto" carpeta="Catalogos" etiqueta="Productos">
+		<modelo nombre="Producto"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+
+	<modulo nombre="Categoria" carpeta="Catalogos" etiqueta="Categorias">
+		<modelo nombre="Categoria"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+
+	<modulo nombre="Marca" carpeta="Catalogos" etiqueta="Marcas">
+		<modelo nombre="Marca"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+
+	<modulo nombre="Cliente" carpeta="Comercial" etiqueta="Clientes">
+		<modelo nombre="Cliente"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+
+	<modulo nombre="Proveedor" carpeta="Compras" etiqueta="Proveedores">
+		<modelo nombre="Proveedor"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+
+	<modulo nombre="Empleado" carpeta="Administracion" etiqueta="Empleados">
+		<modelo nombre="Empleado"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+
+	<modulo nombre="Compra" carpeta="Compras" etiqueta="Compras">
+		<modelo nombre="Compra"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+
+	<modulo nombre="Venta" carpeta="Comercial" etiqueta="Ventas">
+		<modelo nombre="Venta"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+
+	<modulo nombre="Inventario" carpeta="Inventario" etiqueta="Inventario">
+		<modelo nombre="Producto"/>
+		<tab nombre="Inventario"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+		
+</aplicacion>
